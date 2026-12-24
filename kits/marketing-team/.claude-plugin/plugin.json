@@ -1,0 +1,10 @@
+{
+  "name": "marketing-team",
+  "version": "0.1.0",
+  "description": "A researcher, a writer and an editor that plan and make a campaign from real facts.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}

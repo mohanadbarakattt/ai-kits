@@ -1,0 +1,10 @@
+{
+  "name": "sales-team",
+  "version": "0.1.0",
+  "description": "Finds the right companies, writes first messages worth answering, prepares calls and writes proposals.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}

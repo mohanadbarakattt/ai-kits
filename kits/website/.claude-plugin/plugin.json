@@ -1,0 +1,10 @@
+{
+  "name": "website",
+  "version": "0.1.0",
+  "description": "Plan, design, write, build and check a website that does not look like a template.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
