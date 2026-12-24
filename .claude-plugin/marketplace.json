@@ -1,0 +1,37 @@
+{
+  "name": "ai-kits",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Ready-made kits that teach an AI a whole job.",
+  "plugins": [
+    {
+      "name": "website",
+      "source": "./kits/website",
+      "description": "Plan, design, write, build and check a website that does not look like a template."
+    },
+    {
+      "name": "marketing-team",
+      "source": "./kits/marketing-team",
+      "description": "A researcher, a writer and an editor that plan and make a campaign from real facts."
+    },
+    {
+      "name": "sales-team",
+      "source": "./kits/sales-team",
+      "description": "Finds the right companies, writes first messages worth answering, prepares calls and writes proposals."
+    },
+    {
+      "name": "reverse-engineering",
+      "source": "./kits/reverse-engineering",
+      "description": "Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly."
+    },
+    {
+      "name": "video-engine",
+      "source": {
+        "source": "github",
+        "repo": "mohanadbarakattt/video-engine"
+      },
+      "description": "Edit videos by editing one JSON file: rough cuts, captions, titles, b-roll and music."
+    }
+  ]
+}

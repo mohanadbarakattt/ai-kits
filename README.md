@@ -1,0 +1,39 @@
+# AI Kits
+
+Ready-made kits that teach an AI a whole job, with the steps, the checks and the limits.
+
+| Kit | What it does | One file for any AI |
+|---|---|---|
+| [Website kit](kits/website) | Plan, design, write, build and check a website that does not look like a template. | [website.md](ready/website.md) |
+| [Marketing team](kits/marketing-team) | A researcher, a writer and an editor that plan and make a campaign from real facts. | [marketing-team.md](ready/marketing-team.md) |
+| [Sales team](kits/sales-team) | Finds the right companies, writes first messages worth answering, prepares calls and writes proposals. | [sales-team.md](ready/sales-team.md) |
+| [Reverse engineering kit](kits/reverse-engineering) | Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly. | [reverse-engineering.md](ready/reverse-engineering.md) |
+| [Video engine](https://github.com/mohanadbarakattt/video-engine) | Turns recordings into finished videos on your own computer. | [AGENTS.md](https://github.com/mohanadbarakattt/video-engine/blob/main/AGENTS.md) |
+
+## Claude Code
+
+```
+/plugin marketplace add mohanadbarakattt/ai-kits
+/plugin install website@ai-kits
+```
+
+Change `website` to the kit you want, then ask for the job in your own words.
+
+## ChatGPT, Gemini, Grok, Cursor and others
+
+Download the file in the last column and attach it to your chat or project. Then ask for the job.
+
+## How the kits behave
+
+- They ask only for what they cannot find out.
+- They never invent reviews, numbers or proof.
+- They write drafts. Sending, posting and paying stay with you.
+- They say what they checked and what they could not.
+
+A kit makes an AI more careful and consistent. It does not replace a lawyer, a designer's eye or knowing your customers.
+
+## Change a kit
+
+Edit the files in `kits/`, then run `python build.py` to remake the single files.
+
+MIT licence.

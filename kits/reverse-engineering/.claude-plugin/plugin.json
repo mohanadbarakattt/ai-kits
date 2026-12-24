@@ -1,0 +1,10 @@
+{
+  "name": "reverse-engineering",
+  "version": "0.1.0",
+  "description": "Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
