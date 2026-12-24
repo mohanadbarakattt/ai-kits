@@ -8,7 +8,7 @@ Ready-made kits that teach an AI a whole job, with the steps, the checks and the
 | [Marketing team](kits/marketing-team) | A researcher, a writer and an editor that plan and make a campaign from real facts. | [marketing-team.md](ready/marketing-team.md) |
 | [Sales team](kits/sales-team) | Finds the right companies, writes first messages worth answering, prepares calls and writes proposals. | [sales-team.md](ready/sales-team.md) |
 | [Reverse engineering kit](kits/reverse-engineering) | Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly. | [reverse-engineering.md](ready/reverse-engineering.md) |
-| [Video engine](https://github.com/mohanadbarakattt/video-engine) | Turns recordings into finished videos on your own computer. | [AGENTS.md](https://github.com/mohanadbarakattt/video-engine/blob/main/AGENTS.md) |
+| [Video engine](https://github.com/mohanadbarakattt/video-engine) | Turns recordings, photos and songs into finished videos on your own computer, with looks, transitions and sounds included. | [AGENTS.md](https://github.com/mohanadbarakattt/video-engine/blob/main/AGENTS.md) |
 
 ## Claude Code
 
@@ -35,5 +35,7 @@ A kit makes an AI more careful and consistent. It does not replace a lawyer, a d
 ## Change a kit
 
 Edit the files in `kits/`, then run `python build.py` to remake the single files.
+
+The video engine also holds free assets: [6 colour looks](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/looks) and [7 sound effects](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/sounds).
 
 MIT licence.
