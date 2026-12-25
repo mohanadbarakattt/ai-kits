@@ -16,7 +16,7 @@ One model with every column gives groups nobody can name. Write one business que
 | How do they buy? | shares by class, weekend, days booked ahead |
 | What extras can we sell? | share of orders with each extra, share by channel |
 
-Never put two columns with a correlation of 0.8 or more in the same model. That idea would count twice.
+Never put two columns with a correlation of 0.8 or more, or -0.8 or less, in the same model. That idea would count twice.
 
 ## 2. Run it
 1. Put every column on the same scale (mean 0, standard deviation 1). Otherwise the one with the biggest numbers decides.
