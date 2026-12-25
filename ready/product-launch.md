@@ -74,6 +74,8 @@ Words to delete unless proven: best, first, number one, guaranteed, unlimited, i
 
 Give the person a table: phrase, proof that it is searched, who ranks now, our page, order. Then a first month of tasks. Never promise a position.
 
+For keyword research and a full site check with tools, use the [SEO and GEO skill](https://github.com/mohanadbarakattt/seo-geo-skill).
+
 ---
 
 # Skill: launch-in-a-month

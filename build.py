@@ -13,6 +13,8 @@ for kit in sorted((root / "kits").iterdir()):
             meta, body = re.match(r"---\n(.*?)\n---\n+(.*)", f.read_text(encoding="utf-8"), re.S).groups()
             name, when = re.search(r"name: (.+)", meta)[1], re.search(r"description: (.+)", meta)[1]
             parts.append(f"---\n\n# {kind}: {name}\n\n*{when}*\n\n" + re.sub(r"^(#+) ", r"#\1 ", body.strip(), flags=re.M))
+            for extra in sorted(f.parent.glob("references/*.md")) if kind == "Skill" else ():
+                parts.append(f"## From `references/{extra.name}`\n\n" + re.sub(r"^(#+) ", r"##\1 ", extra.read_text(encoding="utf-8").strip(), flags=re.M))
     text, out = "\n\n".join(parts) + "\n", root / "ready" / f"{kit.name}.md"
     if "--check" in sys.argv:
         if not out.exists() or out.read_text(encoding="utf-8") != text:
