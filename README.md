@@ -8,6 +8,7 @@ Ready-made kits that teach an AI a whole job, with the steps, the checks and the
 | [Marketing team](kits/marketing-team) | A researcher, a writer and an editor that plan and make a campaign from real facts. | [marketing-team.md](ready/marketing-team.md) |
 | [Sales team](kits/sales-team) | Finds the right companies, writes first messages worth answering, prepares calls and writes proposals. | [sales-team.md](ready/sales-team.md) |
 | [Reverse engineering kit](kits/reverse-engineering) | Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly. | [reverse-engineering.md](ready/reverse-engineering.md) |
+| [Content manager kit](kits/content-manager) | Runs a small video studio on your own computer: free tools, studying videos, voice, music and posting. | [content-manager.md](ready/content-manager.md) |
 | [Explainer video kit](kits/explainer-video) | Turns a topic into a short animated video drawn with code: script, drawings, movement, voice and a review. | [explainer-video.md](ready/explainer-video.md) |
 | [Desktop app kit](kits/desktop-app) | Plans, builds, tests and ships an offline app that people's own AI can use. | [desktop-app.md](ready/desktop-app.md) |
 | [Product launch kit](kits/product-launch) | Takes an idea from market check to first customers: demand test, price, honest claims, search and a launch month. | [product-launch.md](ready/product-launch.md) |
@@ -39,6 +40,6 @@ A kit makes an AI more careful and consistent. It does not replace a lawyer, a d
 
 Edit the files in `kits/`, then run `python build.py` to remake the single files.
 
-The video engine also holds free assets: [6 colour looks](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/looks) and [7 sound effects](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/sounds).
+The video engine also holds free assets: [6 colour looks](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/looks), [14 music tracks](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/music) and [54 sounds](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/sounds).
 
 MIT licence.

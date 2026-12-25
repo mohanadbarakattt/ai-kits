@@ -26,6 +26,11 @@
       "description": "Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly."
     },
     {
+      "name": "content-manager",
+      "source": "./kits/content-manager",
+      "description": "Runs a small video studio on your own computer: free tools, studying videos, voice, music, a drawn presenter and posting."
+    },
+    {
       "name": "explainer-video",
       "source": "./kits/explainer-video",
       "description": "Turns a topic into a short animated video drawn with code: script, drawings, movement, voice and a review."
