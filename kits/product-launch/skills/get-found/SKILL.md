@@ -19,3 +19,5 @@ description: Use to plan how a product gets found on Google and in answers from 
 - Answers change from one try to the next. Ask the same 10 questions 5 times each, once a month, and write down who is named.
 
 Give the person a table: phrase, proof that it is searched, who ranks now, our page, order. Then a first month of tasks. Never promise a position.
+
+For keyword research and a full site check with tools, use the [SEO and GEO skill](https://github.com/mohanadbarakattt/seo-geo-skill).

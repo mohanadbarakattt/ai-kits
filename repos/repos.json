@@ -1,0 +1,124 @@
+[
+  {
+    "kit": "seo", "repo": "seo-geo-skill", "title": "SEO and GEO skill", "accent": "#FFB71B", "art": "kit-seo",
+    "promise": "Finds what people really search for, what hides your site from Google and AI answers, and what to fix first.",
+    "prompt": "Why is my site not on Google?",
+    "how": "Two small Python tools collect the proof. The skill turns it into at most five fixes and a page plan. No account, no key, nothing to install but Python.",
+    "example": "Real run on [mbai-group.com](https://mbai-group.com), December 25, 2026: the live site, then the new build with the fixes it asked for.",
+    "before": ["0 words on the page without JavaScript", "13 pages with the same title", "Missing pages answered 200, not 404"],
+    "after": ["700 words on the home page", "16 pages, each with its own title", "A real 404, and Arabic has its own address"],
+    "extra": "Real searches it found the same day, asked from Egypt:\n\n| Phrase | Wants | Signal | Volume |\n|---|---|---|---|\n| شركة تصميم مواقع في مصر | buy | 79 | unknown |\n| web design company egypt | buy | 65 | unknown |\n| ai automation agency pricing | buy | 44 | unknown |\n| web developer salary in egypt | job | 37 | unknown |\n\nThe signal says how readily suggestion boxes offer a phrase. It is not a search volume, and the tool never pretends it is. Give it a free Keyword Planner or Search Console export and the last column fills with real numbers.\n\n### Use the tools without an AI\n\n```\npython skills/seo-geo/scripts/site.py https://example.com\npython skills/seo-geo/scripts/keywords.py \"dog trainer\" --country gb\n```\n\n`site.py --strict` fails your build when a page breaks. Run the tests with `python -m unittest discover tests`.",
+    "limits": ["It cannot promise a position on Google or a place in an AI answer. Nobody can.", "It cannot see rankings, links from other sites, or a firewall that blocks bots.", "The free suggestion boxes can slow down or refuse. It then says what is missing."],
+    "topics": ["seo", "geo", "aeo", "keyword-research", "ai-seo", "technical-seo", "claude-skills", "claude-code", "agent-skills", "generative-engine-optimization", "python"]
+  },
+  {
+    "kit": "website", "repo": "website-skills", "title": "Website skills", "accent": "#1FA58F", "art": "kit-website",
+    "promise": "Your AI plans, writes, designs, builds and checks a website that does not look like a template.",
+    "prompt": "Build me a site for my dental clinic in Cairo.",
+    "how": "Each page gets one job before anyone picks a colour. Then the look, the words, the build and an honest check.",
+    "example": "Made-up clinic. The first line of the home page.",
+    "before": ["Welcome to our world-class clinic", "We are passionate about your smile"],
+    "after": ["Dentist in Maadi, open until 10 pm", "See the prices, then book on WhatsApp"],
+    "limits": ["It will not invent reviews, awards or customers.", "It needs your real photos, prices and opening hours.", "You choose the host and press publish."],
+    "topics": ["web-design", "website", "landing-page", "frontend", "copywriting", "ui-design", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": "marketing-team", "repo": "marketing-team-skills", "title": "Marketing team skills", "accent": "#E8664A", "art": "kit-marketing-team",
+    "promise": "A researcher, a writer and an editor inside your AI. They plan and make a campaign from facts, not slogans.",
+    "prompt": "Plan a two week launch for my online store.",
+    "how": "The brief comes first, with every line marked known or guess. The writer works from it, and the editor fails anything vague, false or dull.",
+    "example": "Made-up booking app. Who is it for?",
+    "before": ["Busy women aged 25 to 40"],
+    "after": ["Runs a salon alone, loses bookings in her chats"],
+    "limits": ["It writes drafts. You post them.", "It will not make up results, reviews or a deadline.", "Without real customers to listen to, the brief stays a list of guesses, and it says so."],
+    "topics": ["marketing", "content-marketing", "copywriting", "social-media", "campaign", "claude-skills", "claude-code", "ai-agents", "agent-skills"]
+  },
+  {
+    "kit": "sales-team", "repo": "sales-team-skills", "title": "Sales team skills", "accent": "#FFB71B", "art": "kit-sales-team",
+    "promise": "Your AI finds companies that fit, writes first messages worth answering, prepares calls and writes proposals.",
+    "prompt": "Find 10 clinics that fit and draft a first message.",
+    "how": "No real reason to write means no message. One agent checks the company first, and another reads your draft as the buyer.",
+    "example": "Made-up clinic. The first line of the message.",
+    "before": ["I hope this email finds you well", "We are a leading provider of solutions"],
+    "after": ["Your booking line closes at 5", "Do you lose the evening patients?"],
+    "limits": ["Drafts only. You read and send each one.", "It uses public business details, never private ones.", "Rules on contacting people differ by country. Check yours."],
+    "topics": ["sales", "cold-email", "lead-generation", "outreach", "proposal", "claude-skills", "claude-code", "ai-agents", "agent-skills"]
+  },
+  {
+    "kit": "reverse-engineering", "repo": "reverse-engineering-skills", "title": "Reverse engineering skills", "accent": "#8FC7D9", "art": "kit-reverse-engineering",
+    "promise": "Your AI works out how code, a product, a file format or an API really behaves, and shows its proof.",
+    "prompt": "Map this codebase. How does an order flow through it?",
+    "how": "It follows one real action from the first door to the last side effect, with a file and line at each step. Every statement is marked ran it, read it or guess.",
+    "example": "Made-up shop. How do orders work?",
+    "before": ["Orders seem to go into some queue"],
+    "after": ["orders.ts:41 checks stock (ran it)", "pay.ts:88 charges before locking (read it)", "Risk: two buyers, one last item"],
+    "limits": ["Only for code, products and traffic you have the right to study.", "It will not break a login, a licence check or copy protection.", "It rebuilds ideas. It does not copy code, names or artwork."],
+    "topics": ["reverse-engineering", "codebase", "code-analysis", "api", "file-format", "documentation", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": "content-manager", "repo": "video-studio-skills", "title": "Video studio skills", "accent": "#E8664A", "art": "kit-content-manager",
+    "promise": "Run a small video studio on your own computer: study what works, direct the voice, make the music and post everywhere.",
+    "prompt": "Study this video I like, then plan mine the same way.",
+    "how": "Free tools measure the video, so the plan copies a method and not somebody's work. Drafts first, always.",
+    "example": "Made-up measurements. Why does this video work?",
+    "before": ["It feels fast and fun"],
+    "after": ["34 seconds, 14 cuts, 2.1 s a shot", "Question at 1.8 s, answer at 29 s", "0.6 s of quiet before the loudest hit"],
+    "limits": ["It can measure how a video is made. It cannot know why it got views.", "FFmpeg is needed for studying videos, and Node.js for the music.", "Nothing is posted until you say so."],
+    "topics": ["video", "content-creation", "ffmpeg", "youtube", "tiktok", "music-generation", "text-to-speech", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": "explainer-video", "repo": "explainer-video-skills", "title": "Explainer video skills", "accent": "#FFB71B", "art": "kit-explainer-video",
+    "promise": "One topic in, one short animated video out. Your AI draws it with code: no filming, no video credits.",
+    "prompt": "Make a 30 second explainer: why does mint feel cold?",
+    "how": "Words first, then one picture for each sentence, then motion that means something. The scenes are code, so any of them can be changed later.",
+    "example": "The first sentence of the video.",
+    "before": ["Did you know that mint feels cold?", "In this video we will find out why"],
+    "after": ["Mint is not cold", "It presses the same button cold does"],
+    "limits": ["Needs Node.js, FFmpeg and Chrome or Edge to make the file. Without them you still get the script and drawings.", "It draws. It does not make lifelike footage.", "Facts without a source stay out, so bring a topic that has some."],
+    "topics": ["animation", "explainer-video", "motion-graphics", "canvas", "video-generation", "ffmpeg", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": "desktop-app", "repo": "desktop-app-skills", "title": "Desktop app skills", "accent": "#8FC7D9", "art": "kit-desktop-app",
+    "promise": "Your AI plans, builds, tests and ships an app that works offline, and that other people's AI can use.",
+    "prompt": "I want an offline app that renames my photos.",
+    "how": "The hardest part is proved first. Then one project file, a safe door for AI, a licence check and an installer tested on a computer that has never seen it.",
+    "example": "Made-up app. May we sell it with these parts?",
+    "before": ["Everything we used is free"],
+    "after": ["React: MIT, keep the notice", "FFmpeg, common Windows build: GPL, replace", "Click sound: no licence shown, replace"],
+    "limits": ["The licence check finds problems. It is not legal advice.", "Examples use Electron and Windows. The methods fit other tools.", "Signing needs a certificate that you buy."],
+    "topics": ["desktop-app", "electron", "offline-first", "installer", "mcp", "open-source-licensing", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": "product-launch", "repo": "product-launch-skills", "title": "Product launch skills", "accent": "#1FA58F", "art": "kit-product-launch",
+    "promise": "From \"is this worth building\" to the first paying customers, with a pass mark set before the test.",
+    "prompt": "I want to sell a booking app for barbers. Worth building?",
+    "how": "Market, demand, price, claims, search and a day by day launch. Each step can say no, which is the point.",
+    "example": "Made-up app for barbers. Is there demand?",
+    "before": ["20 friends said they would use it"],
+    "after": ["Pass: 5 of 40 barbers pay a deposit", "By Friday, spending at most $50", "If it fails: new message, call ten"],
+    "limits": ["A person has to talk to customers, spend the money and post.", "It cannot promise sales.", "If the test fails, it says so."],
+    "topics": ["startup", "product-launch", "mvp", "pricing", "market-research", "indie-hacker", "validation", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": "job-search", "repo": "cv-skill", "title": "CV skill", "accent": "#E8664A", "art": "kit-job-search",
+    "promise": "Your AI writes a CV from your real work, with the proof in bold, and checks the finished PDF.",
+    "prompt": "Make my CV for an AI engineer role.",
+    "how": "It reads your old CV, projects and code first. Every number needs a source, and the PDF is read back the way screening software reads it.",
+    "example": "Made-up person. One line of the CV.",
+    "before": ["Responsible for the company website"],
+    "after": ["Rebuilt the shop's site: loads in 2 seconds, was 6"],
+    "limits": ["It will not invent a job, a number or a skill.", "It cannot promise an interview.", "It never sends or uploads your CV unless you ask."],
+    "topics": ["cv", "resume", "resume-builder", "ats", "job-search", "career", "claude-skills", "claude-code", "agent-skills"]
+  },
+  {
+    "kit": null, "repo": "builder-skills", "title": "Builder skills", "accent": "#FFB71B", "art": "benchmark-ai-work",
+    "promise": "Small skills and prompts for people who build with AI: test its work, publish safely, and keep your site honest.",
+    "prompt": "Is this AI good enough to use? Test it properly.",
+    "how": "Each one was written after it was needed on a real project. Use one, or all of them.",
+    "example": "Made-up test of 20 answers.",
+    "before": ["The AI did a great job"],
+    "after": ["Pass mark, set first: 15 of 20", "Judges did not know which was AI", "14 of 20 usable. Failed, by one"],
+    "limits": ["They are separate tools, not one system.", "`desktop-eyes` lets an AI see your screen. Read it before you turn it on."],
+    "topics": ["ai-evaluation", "benchmark", "prompts", "open-source", "developer-tools", "claude-skills", "claude-code", "agent-skills"]
+  }
+]
