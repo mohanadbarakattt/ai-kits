@@ -1,7 +1,7 @@
 {
   "name": "job-search",
-  "version": "0.1.0",
-  "description": "Writes a CV that gets read: built from real work, experience first, the proof in bold, checked as a PDF.",
+  "version": "0.2.0",
+  "description": "Writes a CV that gets read, a cover letter that sounds like you and a two-minute introduction, all from your real work.",
   "author": {
     "name": "Mohanad Barakat"
   },
