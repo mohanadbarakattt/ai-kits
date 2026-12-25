@@ -45,7 +45,7 @@ END;
 - List every column. A column you forget in `INSTEAD OF UPDATE` is silently not updated.
 - **Identity columns:** if someone may use `IDENTITY_INSERT ON`, keep their ID. Without it, the identity column in `inserted` is 0.
 - **NULL:** `A <> B` is not true when one is NULL, so the row is skipped. Say so in the message.
-- **Updates that change the key:** `inserted` and `deleted` no longer match on it. Join on a column that never changes. If there is none, pair rows by `ROW_NUMBER()` in both tables, test it on a large batch, and note that Microsoft does not promise the order.
+- **Updates that change the key:** `inserted` and `deleted` no longer match on it. Join on a column that never changes. If there is none, let a key change through only when the update has one row, and refuse a bigger one with a clear message. Do not pair the rows by `ROW_NUMBER()`: SQL Server does not promise the same order in both tables, so a new row can be checked against the wrong old one.
 - Do not create `#temp` tables in a trigger. The caller may have one with the same name. Use a table variable.
 - **IDs that do not exist:** the join drops those rows, so the message must cover them too. In a table you did not join, SQL Server gives its own foreign key error and cancels the statement, as it does for a duplicate key.
 

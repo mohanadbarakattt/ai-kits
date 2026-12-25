@@ -17,7 +17,7 @@ description: Use to clean a messy dataset, or to turn a table of transactions in
 7. **One row per customer:** counts, recency from a fixed date, sums, averages, and the share of rows with each flag.
 8. **Outliers,** on the customer table. Cap at Q1 − 1.5 × IQR and Q3 + 1.5 × IQR. Leave shares between 0 and 1 alone.
 9. **Check:** no missing values, sensible ranges, row counts that add up at every step.
-10. **Correlations.** List every pair at 0.8 or more. Keep the columns if the brief asks for them, and say which ones not to use together.
+10. **Correlations.** List every pair at 0.8 or more, or -0.8 or less. Keep the columns if the brief asks for them, and say which ones not to use together.
 
 Do coherence before outliers. A wrong value is an error to fix, an extreme one may be your best customer.
 
