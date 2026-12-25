@@ -1,0 +1,10 @@
+{
+  "name": "content-manager",
+  "version": "0.1.0",
+  "description": "Runs a small video studio on your own computer: free tools, studying videos, voice, music, a drawn presenter and posting.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
