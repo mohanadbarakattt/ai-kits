@@ -48,7 +48,12 @@
     {
       "name": "job-search",
       "source": "./kits/job-search",
-      "description": "Writes a CV that gets read: built from real work, experience first, the proof in bold, checked as a PDF."
+      "description": "Writes a CV that gets read, a cover letter that sounds like you and a two-minute introduction, all from your real work."
+    },
+    {
+      "name": "student-projects",
+      "source": "./kits/student-projects",
+      "description": "Helps students do data and business projects themselves: clean data, groups, processes, databases, surveys, SAP, regression and the report."
     },
     {
       "name": "video-engine",
