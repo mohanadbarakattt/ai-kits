@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- The short animation at the top of each repo. ?repo=<name>&d=<json>. film.draw(seconds) draws one moment. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>html,body{margin:0;overflow:hidden}canvas{display:block}</style></head><body><canvas width="1000" height="500"></canvas>
+<script>
+const g = document.querySelector('canvas').getContext('2d'), W = 1000, H = 500;
+const NIGHT = '#131A2B', PANEL = '#1D2740', PAPER = '#F5F7F2', INK = '#0F201C', NILE = '#0B6B5E', CORAL = '#E8664A', GREY = '#A9B4C8';
+const k = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a))), smooth = (x) => x * x * (3 - 2 * x), pop = (x) => x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2;
+const box = (x, y, w, h, c, r = 14) => { g.beginPath(); g.roundRect(x, y, w, h, r); g.fillStyle = c; g.fill(); };
+const line = (pts, c, lw) => { g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); g.strokeStyle = c; g.lineWidth = lw; g.lineCap = g.lineJoin = 'round'; g.stroke(); };
+const text = (s, x, y, size, c, w = 500, max) => { do { g.font = `${w} ${size}px "Readex Pro"`; } while (max && g.measureText(s).width > max && --size > 12); g.fillStyle = c; g.fillText(s, x, y); return g.measureText(s).width; };
+const tick = (x, y, c) => line([[x - 9, y], [x - 2, y + 7], [x + 11, y - 9]], c, 5), cross = (x, y, c) => { line([[x - 8, y - 8], [x + 8, y + 8]], c, 5); line([[x + 8, y - 8], [x - 8, y + 8]], c, 5); };
+const fade = (a, f) => { if (a <= 0) return; g.save(); g.globalAlpha *= a; f(); g.restore(); };
+
+window.start = async (d) => {
+  await Promise.all([400, 500, 600, 700].map((w) => document.fonts.load(`${w} 30px "Readex Pro"`)));
+  if (!document.fonts.check('600 30px "Readex Pro"')) throw new Error('The font did not load');
+  const art = new Image(); art.src = d.art; await art.decode();
+  const shown = d.skills.slice(0, d.skills.length > 6 ? 5 : 6), rest = d.skills.length - shown.length, step = Math.min(.42, 2 / shown.length);
+  const rows = [...d.before.map((s) => [s, 0]), ...d.after.map((s) => [s, 1])];
+  const seconds = 5.2 + rows.length * .5 + 2.8;
+  const draw = (t) => {
+    g.globalAlpha = 1; g.fillStyle = NIGHT; g.fillRect(0, 0, W, H);
+    // 1. Someone asks
+    fade(1 - k(t, 2.2, 2.5), () => {
+      const n = Math.round(d.prompt.length * k(t, .15, 1.5)), y = 190 - 30 * smooth(k(t, 2.2, 2.5));
+      box(70, y, 860, 112, PAPER, 56); const w = text(d.prompt.slice(0, n), 120, y + 67, 31, INK, 500, 700);
+      if (t % .6 < .36 || t < 1.5) box(124 + w, y + 36, 4, 42, NILE, 2);
+      const p = k(t, 1.6, 1.75) - k(t, 1.75, 1.95); g.save(); g.translate(876, y + 56); g.scale(1 - .16 * p, 1 - .16 * p); g.beginPath(); g.arc(0, 0, 36, 0, 7); g.fillStyle = d.accent; g.fill(); line([[0, 13], [0, -13]], INK, 5); line([[-10, -4], [0, -14], [10, -4]], INK, 5); g.restore();
+    });
+    // 2. The skills do their part
+    fade(k(t, 2.4, 2.7) * (1 - k(t, 5, 5.25)), () => {
+      const h = 62, top = 250 - ((shown.length + (rest ? .7 : 0)) * h) / 2;
+      shown.forEach((s, i) => {
+        const a = pop(k(t, 2.5 + i * step, 2.8 + i * step)), done = k(t, 2.75 + i * step, 2.95 + i * step), y = top + i * h;
+        fade(k(t, 2.5 + i * step, 2.65 + i * step), () => { box(56 - 30 * (1 - a), y, 380, 50, PANEL, 12); g.beginPath(); g.arc(88 - 30 * (1 - a), y + 25, 13, 0, 7); g.fillStyle = done ? d.accent : '#34405E'; g.fill(); if (done) line([[82, y + 25], [87, y + 30], [95, y + 19]], INK, 3.5); text(s, 116 - 30 * (1 - a), y + 33, 21, PAPER, 500, 300); });
+      });
+      if (rest) text(`and ${rest} more`, 116, top + shown.length * h + 26, 19, GREY);
+      const z = pop(k(t, 2.5, 3)); g.save(); g.translate(716, 250); g.scale(z, z); g.beginPath(); g.roundRect(-236, -118, 472, 236, 18); g.clip(); g.drawImage(art, -236, -118, 472, 236); g.restore();
+    });
+    // 3. What changes
+    fade(k(t, 5.2, 5.5), () => {
+      const h = Math.min(62, 330 / rows.length), gap = 40, all = rows.length * h + 2 * gap, top = Math.max(34, 224 - all / 2);
+      let y = top;
+      rows.forEach(([s, good], i) => {
+        const at = 5.4 + i * .5 + (good ? .35 : 0);
+        if (!i || good !== rows[i - 1][1]) { fade(k(t, at - .2, at), () => text(good ? 'After' : 'Before', 72, y + 24, 20, good ? d.accent : GREY, 700)); y += gap; }
+        fade(k(t, at, at + .25), () => { const x = 24 * (1 - smooth(k(t, at, at + .3))); box(60 + x, y, 880, h - 8, good ? PAPER : PANEL, 12); (good ? tick : cross)(94 + x, y + h / 2 - 4, good ? NILE : CORAL); text(s, 126 + x, y + h / 2 + 5, Math.min(27, h * .46), good ? INK : GREY, good ? 600 : 400, 790); });
+        y += h;
+      });
+      fade(k(t, 5.4, 5.7), () => { text(d.repo, 72, 470, 20, GREY, 500); });
+    });
+  };
+  window.film = { seconds, draw };
+  return seconds;
+};
+</script></body></html>
