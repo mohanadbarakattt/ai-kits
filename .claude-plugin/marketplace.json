@@ -41,6 +41,11 @@
       "description": "Takes an idea from market check to first customers: demand test, price, honest claims, search and a launch month."
     },
     {
+      "name": "job-search",
+      "source": "./kits/job-search",
+      "description": "Writes a CV that gets read: built from real work, experience first, the proof in bold, checked as a PDF."
+    },
+    {
       "name": "video-engine",
       "source": {
         "source": "github",

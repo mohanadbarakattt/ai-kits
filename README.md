@@ -11,6 +11,7 @@ Ready-made kits that teach an AI a whole job, with the steps, the checks and the
 | [Explainer video kit](kits/explainer-video) | Turns a topic into a short animated video drawn with code: script, drawings, movement, voice and a review. | [explainer-video.md](ready/explainer-video.md) |
 | [Desktop app kit](kits/desktop-app) | Plans, builds, tests and ships an offline app that people's own AI can use. | [desktop-app.md](ready/desktop-app.md) |
 | [Product launch kit](kits/product-launch) | Takes an idea from market check to first customers: demand test, price, honest claims, search and a launch month. | [product-launch.md](ready/product-launch.md) |
+| [Job search kit](kits/job-search) | Writes a CV that gets read: built from real work, experience first, the proof in bold, checked as a PDF. | [job-search.md](ready/job-search.md) |
 | [Video engine](https://github.com/mohanadbarakattt/video-engine) | Turns recordings, photos and songs into finished videos on your own computer, with looks, transitions and sounds included. | [AGENTS.md](https://github.com/mohanadbarakattt/video-engine/blob/main/AGENTS.md) |
 
 ## Claude Code

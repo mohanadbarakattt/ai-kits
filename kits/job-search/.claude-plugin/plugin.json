@@ -1,0 +1,10 @@
+{
+  "name": "job-search",
+  "version": "0.1.0",
+  "description": "Writes a CV that gets read: built from real work, experience first, the proof in bold, checked as a PDF.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
