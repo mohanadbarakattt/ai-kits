@@ -1,0 +1,10 @@
+{
+  "name": "desktop-app",
+  "version": "0.1.0",
+  "description": "Plans, builds, tests and ships an offline app that people's own AI can use.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}

@@ -26,6 +26,21 @@
       "description": "Works out how code, a product, a file format or an API behaves, then rebuilds the idea cleanly."
     },
     {
+      "name": "explainer-video",
+      "source": "./kits/explainer-video",
+      "description": "Turns a topic into a short animated video drawn with code: script, drawings, movement, voice and a review."
+    },
+    {
+      "name": "desktop-app",
+      "source": "./kits/desktop-app",
+      "description": "Plans, builds, tests and ships an offline app that people's own AI can use."
+    },
+    {
+      "name": "product-launch",
+      "source": "./kits/product-launch",
+      "description": "Takes an idea from market check to first customers: demand test, price, honest claims, search and a launch month."
+    },
+    {
       "name": "video-engine",
       "source": {
         "source": "github",

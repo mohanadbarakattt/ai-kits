@@ -1,0 +1,10 @@
+{
+  "name": "product-launch",
+  "version": "0.1.0",
+  "description": "Takes an idea from market check to first customers: demand test, price, honest claims, search and a launch month.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
