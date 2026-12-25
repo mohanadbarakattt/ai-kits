@@ -1,0 +1,10 @@
+{
+  "name": "explainer-video",
+  "version": "0.1.0",
+  "description": "Turns a topic into a short animated video drawn with code: script, drawings, movement, voice and a review.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
