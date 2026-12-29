@@ -1,0 +1,10 @@
+{
+  "name": "student-projects",
+  "version": "0.1.0",
+  "description": "Helps students do data and business projects themselves: clean data, groups, processes, databases, surveys, SAP, regression and the report.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "repository": "https://github.com/mohanadbarakattt/ai-kits",
+  "license": "MIT"
+}
