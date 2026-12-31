@@ -45,3 +45,6 @@ Edit the files in `kits/`, then run `python build.py` to remake the single files
 The video engine also holds free assets: [6 colour looks](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/looks), [14 music tracks](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/music) and [54 sounds](https://github.com/mohanadbarakattt/video-engine/tree/main/assets/sounds).
 
 MIT licence.
+
+
+Like this? Tip $5 in crypto: https://nowpayments.io/payment/?iid=5335075414
