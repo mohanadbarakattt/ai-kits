@@ -43,3 +43,5 @@ Write HTML and print it to PDF, or use any tool that keeps the text selectable.
 - Tell the person what you could not check and what you assumed.
 
 Do not send, upload or publish the CV unless the person asks for that.
+
+For a CV in Arabic, follow `references/arabic-cv-template.md`.
